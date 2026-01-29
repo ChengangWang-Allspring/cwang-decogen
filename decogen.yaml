@@ -1,0 +1,6 @@
+outputDirectory: .
+modelConfig:
+  repository: https://rune-repository.aws.allspringglobal.local/runes
+  name: portfolio_management.portfolio_holdings_api:1.0.x
+dotnet:
+  enabled: true
